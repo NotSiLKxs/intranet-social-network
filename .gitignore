@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Local database configuration
+dbcon.local.php
+
+# Runtime uploads and generated profile media
+upload/*
+!upload/.gitkeep
+images/profiles/*
+!images/profiles/.gitkeep
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
